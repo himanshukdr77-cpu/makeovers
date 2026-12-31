@@ -3,8 +3,8 @@ import path from 'node:path'
 
 export type Booking = { id: string; createdAt: string; name: string; phone: string; service: string; date: string; area: string; notes: string }
 
-const url = process.env.UPSTASH_REDIS_REST_URL
-const token = process.env.UPSTASH_REDIS_REST_TOKEN
+const url = process.env.KV_REST_API_URL
+const token = process.env.KV_REST_API_TOKEN
 const file = path.join(process.cwd(), 'data', 'bookings.jsonl')
 
 async function redis(command: string[]) {
